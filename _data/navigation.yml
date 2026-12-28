@@ -25,6 +25,9 @@ main:
 
   - title: "Resume"
     url: /resume/
+
+  - title: "Portfolio"
+    url: /assets/portfolio/LanceNichollsPortfolio.pdf
   
   - title: "<i class='fab fa-linkedin-in' aria-hidden='true'></i><span class='sr-only'> LinkedIn</span>"
     url: https://www.linkedin.com/in/YOUR-HANDLE/
