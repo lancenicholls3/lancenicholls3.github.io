@@ -1,0 +1,62 @@
+
+---
+title: "Dynamic Trauma Testing"
+subtitle: "Experimental characterization of wearable medical device reliability under dynamic mechanical loading"
+organization: "Insulet | R&D Mechanical Engineering"
+date: 2026-12-18
+thumbnail: /assets/images/dynamic_trauma_1.png
+---
+
+### Description
+
+During my time as an R&D Mechanical Engineering Co-op at **Insulet Corporation**, I worked on the development of experimental methods to evaluate wearable medical device reliability under dynamic mechanical loading.
+
+The project focused on understanding the relationship between external mechanical loading and cannula micromotion within tissue simulants, with the goal of developing more representative methods for evaluating device performance during real-world movement.
+
+### Engineering Objectives
+
+- Characterize cannula micromotion under dynamic loading.
+- Develop repeatable mechanical testing methods.
+- Investigate cyclic compression, shear, and vibration.
+- Evaluate loading conditions representative of real-world movement.
+
+### Engineering Approach
+
+I developed custom mechanical testing fixtures and experimental setups to investigate device behavior under controlled loading conditions.
+
+The work incorporated **Instron mechanical testing, ballistic gel tissue simulants, high-speed imaging, accelerometer measurements, and vibration testing**.
+
+These methods supported the investigation of dynamic mechanical interactions between wearable medical devices and the body.
+
+### Technical Skills
+
+<div class="engineering-skill-tags">
+  <span>Mechanical Design</span>
+  <span>Experimental Biomechanics</span>
+  <span>Reliability Testing</span>
+  <span>Instron Testing</span>
+  <span>High-Speed Imaging</span>
+  <span>Vibration Testing</span>
+  <span>Data Analysis</span>
+  <span>Rapid Prototyping</span>
+</div>
+
+---
+
+### Gallery
+
+<div class="engineering-detail-gallery">
+
+  <img
+    src="{{ '/assets/images/dynamic_trauma_1.png' | relative_url }}"
+    alt="Dynamic trauma testing setup">
+
+  <img
+    src="{{ '/assets/images/dynamic_trauma_2.png' | relative_url }}"
+    alt="Experimental mechanical testing apparatus">
+
+  <img
+    src="{{ '/assets/images/dynamic_trauma_3.png' | relative_url }}"
+    alt="Dynamic loading characterization">
+
+</div>
