@@ -1,0 +1,69 @@
+
+---
+title: "Angled Insertion Testing Setup"
+subtitle: "Adjustable mechanical fixture for repeatable insertion force testing"
+organization: "Insulet | R&D Mechanical Engineering"
+date: 2026-11-30
+thumbnail: /assets/images/angled_insertion_1.png
+---
+
+### Description
+
+During my time at **Insulet Corporation**, I designed an adjustable mechanical testing fixture to expand insertion force testing capabilities beyond conventional perpendicular insertion.
+
+Existing insertion force testing was primarily performed at **90°**, while the available angled testing fixture was incompatible with the intended Instron testing system and lacked repeatable specimen positioning.
+
+The objective was to develop a compact and adaptable testing setup that improved experimental control while maintaining compatibility with existing equipment.
+
+### Design Challenges
+
+- Limited available space within the Instron testing system.
+- Incompatibility of the existing angled testing fixture.
+- Lack of repeatable X-Y specimen positioning.
+- Lack of controlled angular adjustment and measurement.
+
+### Design Requirements
+
+- Compatibility with existing angle blocks.
+- Compatibility with the Instron testing system.
+- Repeatable X-Y positioning.
+- Accurate angular measurement.
+- Compact and adaptable mechanical packaging.
+
+### Engineering Approach
+
+I designed a custom mechanical fixture incorporating controlled positioning and angular adjustment within the spatial constraints of the testing equipment.
+
+The design emphasized **repeatability, usability, mechanical integration, and experimental flexibility**, enabling insertion force characterization across different testing orientations.
+
+### Technical Skills
+
+<div class="engineering-skill-tags">
+  <span>Mechanical Design</span>
+  <span>CAD Modeling</span>
+  <span>Fixture Design</span>
+  <span>Design for Manufacturing</span>
+  <span>Rapid Prototyping</span>
+  <span>Instron Testing</span>
+  <span>Experimental Design</span>
+</div>
+
+---
+
+### Gallery
+
+<div class="engineering-detail-gallery">
+
+  <img
+    src="{{ '/assets/images/angled_insertion_1.png' | relative_url }}"
+    alt="Angled insertion testing fixture CAD model">
+
+  <img
+    src="{{ '/assets/images/angled_insertion_2.png' | relative_url }}"
+    alt="Physical insertion testing fixture">
+
+  <img
+    src="{{ '/assets/images/angled_insertion_3.png' | relative_url }}"
+    alt="Adjustable positioning and angular control">
+
+</div>
