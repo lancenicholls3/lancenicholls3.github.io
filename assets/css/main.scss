@@ -933,3 +933,60 @@ right:30px;
 }
 
 
+
+/* =========================================
+   ENGINEERING PORTFOLIO BUTTONS
+   ========================================= */
+
+.portfolio-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  margin-top: 20px;
+  margin-bottom: 20px;
+}
+
+.portfolio-view-btn,
+.portfolio-download-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  padding: 12px 22px;
+  border: 1.5px solid #111;
+  border-radius: 30px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-decoration: none !important;
+  transition: all 0.2s ease;
+}
+
+.portfolio-view-btn {
+  background: #111;
+  color: #fff !important;
+}
+
+.portfolio-view-btn:hover {
+  background: #444;
+  border-color: #444;
+}
+
+.portfolio-download-btn {
+  background: transparent;
+  color: #111 !important;
+}
+
+.portfolio-download-btn:hover {
+  background: #111;
+  color: #fff !important;
+}
+
+@media screen and (max-width: 700px) {
+  .portfolio-buttons {
+    justify-content: center;
+  }
+}
+
+
+
