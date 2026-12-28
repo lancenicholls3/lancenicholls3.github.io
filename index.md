@@ -34,6 +34,23 @@ sidebar:
     </div>
   </div>
 
+<div class="portfolio-buttons">
+  <a href="{{ '/assets/portfolio/LanceNichollsPortfolio.pdf' | relative_url }}"
+     target="_blank"
+     rel="noopener"
+     class="portfolio-view-btn">
+    <i class="fas fa-file-pdf"></i>
+    View Portfolio
+  </a>
+
+  <a href="{{ '/assets/portfolio/LanceNichollsPortfolio.pdf' | relative_url }}"
+     download="LanceNichollsPortfolio.pdf"
+     class="portfolio-download-btn">
+    <i class="fas fa-download"></i>
+    Download PDF
+  </a>
+</div>
+
   <div class="hero-image-block">
   <div class="hero-photo-card">
     <img src="{{ '/assets/images/IMG_2270.JPG' | relative_url }}" alt="Photo of me">
